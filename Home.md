@@ -1,2 +1,2 @@
 # **Babel**
-- [*Babel Security Policy*](https://github.com/babel/babel/security/policy)
+- [*Babel's Security Policy*](https://github.com/babel/babel/security/policy)
